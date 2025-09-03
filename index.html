@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/navbar/styles.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <title>Document</title>
+</head>
+<body>
+    <header class="header">
+        <a href="#" class="logo"><img class="img" src="/navbar/img/Black___White_Letter_MD_Logo_Instagram_Post-removebg-preview.png" alt=""></a>
+
+        <input type="checkbox" id="check">
+        <label for="check" class="icons">
+            <i class='bx bx-menu' id="menu-icon"></i>
+            <i class='bx bx-x' id="close-icon"></i>
+        </label>
+
+        <nav class="navbar">
+            <a href="#Inicio" style="--i:0;">Inicio</a>
+            <a href="#Empresa" style="--i:1;">Empresas</a>
+            <a href="#Servicios" style="--i:2;">Servicios</a>
+            <a href="#Nosotros" style="--i:3;">Nosotros</a>
+            <a href="#Contacto" style="--i:4;">Contacto</a>
+        </nav>
+    </header>
+
+    <section class="hero-section" id="Inicio">
+        <div class="wrap-hero-section">
+            <h1>¡Bienvenidos!</h1>
+            <p>Somos un empresa dedicada al desarrollo Web y contamos con cursos para brindarte ayuda en todo lo que necesites.</p>
+            <div class="wrap-cta">
+                <a href="#Servicios" class="cta-a">Servicios</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="sectiontwo logos-section" id="Empresa">
+        <div class="wrap-logos-section">
+            <img src="/navbar/img/1-.jpg" alt="" class="logo-brand">
+            <img src="/navbar/img/2-.jpg" alt="" class="logo-brand">
+            <img src="/navbar/img/3-.png" alt="" class="logo-brand">
+            <img src="/navbar/img/4-.png" alt="" class="logo-brand">
+            <img src="/navbar/img/5-.png" alt="" class="logo-brand">
+        </div>
+    </section>
+
+    <section class="section servicios-section" id="Servicios">
+        <div class="wrap-title-section">
+            <h2>Categorías de Servicios</h2>
+        </div>
+
+        <div class="wrap-servicios-section">
+            <a href="" class="item-servicios-section">
+                <img src="/navbar/img/diseño web.jpg" alt="">
+                    <p>Diseños Web</p>
+                </img>
+            </a>
+        </div>
+        <div class="wrap-servicios-section">
+            <a href="" class="item-servicios-section">
+                <img src="/navbar/img/servicio de diseño.png" alt="">
+                    <p>Diseño Grafico</p>
+                </img>
+            </a>
+        </div>
+        <div class="wrap-servicios-section">
+            <a href="" class="item-servicios-section">
+                <img src="/navbar/img/curso de github.jpg" alt="">
+                    <p>Curso de GitHub</p>
+                </img>
+            </a>
+        </div>
+        <div class="wrap-servicios-section">
+            <a href="/navbar/img/responsive_web_mallorca.jpg" class="item-servicios-section">
+                <img src="" alt="">
+                    <p>Servicios Responsive</p>
+                </img>
+            </a>
+        </div>
+        <div class="wrap-servicios-section">
+            <a href="/navbar/img/servicio ia.jpg" class="item-servicios-section">
+                <img src="" alt="">
+                    <p>Servicios IA</p>
+                </img>
+            </a>
+        </div>
+        <div class="wrap-servicios-section">
+            <a href="" class="item-servicios-section">
+                <img src="/navbar/img/servicio de hosting.png" alt="">
+                    <p>Servicios Hosting</p>
+                </img>
+            </a>
+        </div>
+    </section>
+
+    <section class="section two-column-section" id="Nosotros">
+        <div class="wrap-title-section">
+            <h2>Características de nuestro servicios</h2>
+        </div>
+
+        <div class="wrap-two-column">
+            <div class="wrap-img_two-column">
+                <img src="/navbar/img/diseñador.webp" alt="">
+            </div>
+
+            <div class="wrap-img_two-column">
+                <div class="wrap-text-column">
+                    <h3>Más Características</h3>
+                    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Iure, sunt. Minus molestias recusandae labore consequuntur. Dolor praesentium voluptatem officiis sint dignissimos, nisi fugit! Adipisci praesentium optio unde autem perferendis tempore!</p>
+                    <div class="wrap-cta">
+                        <a href="#" class="cta-a">Llamada a la accion</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section two-column-section form" id="Contacto">
+
+    <div class="wrap-title-section">
+        <h2>Formulario de Contacto</h2>
+    </div>
+
+    <div class="wrap-two-column">
+
+        <div class="wrap-img_two-column">
+            <div class="wrap-text-column">
+            <h3>Contacta con nosotros</h3>
+
+            <form action="procesar_formulario.php" method="post" class="form">
+                <label for="nombre">Nombre:</label>
+                <input type="text" name="nombre" id="nombre" required="">
+                <br><br>
+
+                <label for="asunto">Asunto:</label>
+                <input type="text" name="asunto" id="asunto" required="">
+                <br><br>
+
+                <label for="mensaje">Mensaje:</label>
+                <br>
+                <textarea name="mensaje" id="mensaje" rows="4" cols="40" required=""></textarea>
+                <br><br>
+
+                <input type="submit" value="Enviar" class="cta-a">
+            </form>
+
+            </div>
+        </div>
+
+        <div class="wrap-img_two-column">
+            <img src="/navbar/img/diseñador trabajando 2.jpg" alt="">
+        </div>
+    </div>
+    </section>
+
+    <footer class="footer-section">
+    <div class="wrap-footer-section">
+        <div class="wrap-social-logos">
+            <ul>
+                <li>
+                    <a href="">
+                        <img src="/navbar/img/1-removebg-preview.png" alt="" class="social-logo">
+                    </a>
+                </li>
+                <li>
+                    <a href="">
+                        <img src="/navbar/img/3-removebg-preview.png" alt="" class="social-logo">
+                    </a>
+                </li>
+                <li>
+                    <a href="">
+                        <img src="/navbar/img/2-removebg-preview.png" alt="" class="social-logo">
+                    </a>
+                </li>
+                <li>
+                    <a href="">
+                        <img src="/navbar/img/4-removebg-preview.png" alt="" class="social-logo">
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="menu-footer-section">
+        <div class="footer-creds">
+        <p>©copytight 2040 - Agustín Toledo y Santiago Costilla - Todos los derechos reservados.</p>
+        </div>
+    </div>
+
+    </footer>
+</body>
+</html>

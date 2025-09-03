@@ -1,0 +1,342 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat';
+}
+
+body {
+    min-height: 100vh;
+}
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 1.3rem 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+}
+
+.header::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, .1);
+    backdrop-filter: blur(50px);
+    z-index: -1;
+}
+
+.header::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, #fff4, transparent);
+    transition: .5s;
+}
+
+.header:hover::after {
+    left: 100%;
+}
+
+.logo {
+    color: #fff;
+    text-decoration: none;
+}
+
+.img {
+    padding: 0;
+    margin: 0;
+    width: 100px;
+    height: 100px;
+}
+
+.navbar a {
+    font-size: 1.15rem;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    margin-left: 2.5rem;
+}
+
+.navbar a:hover {
+    text-decoration: underline #4a8;
+}
+
+#check {
+    display: none;
+}
+
+.icons {
+    position: absolute;
+    right: 5%;
+    font-size: 2.8rem;
+    color: #fff;
+    cursor: pointer;
+    display: none;
+}
+
+/*--- MEDIA QUERIES ---*/
+
+@media (max-width: 992px) {
+    .header {
+        padding: 1.3rem 5%;
+    }
+}
+
+@media (max-width: 768px) {
+    .icons {
+        display: inline-flex;
+    }
+    
+    #check:checked ~ .icons #menu-icon {
+        display: none;
+    }
+
+    .icons #close-icon {
+        display: none;
+    }
+
+    #check:checked ~ .icons #close-icon {
+        display: inline-flex; 
+    }
+
+    .navbar {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        height: 0;
+        background: rgba(0, 0, 0, .1);
+        backdrop-filter: blur(50px);
+        box-shadow: 0 .5rem 1rem rgba(0, 0, 0, .1);
+        overflow: hidden;
+        transition: .3s ease;
+    }
+
+    #check:checked ~ .navbar {
+        height: 17.7rem; 
+    }
+
+    .navbar a {
+        display: block;
+        font-size: 1.1rem;
+        margin: 1.5rem 0;
+        text-align: center;
+        transform: translateY(-50px);
+        opacity: 0;
+        transition: .3s ease;
+    }
+
+    #check:checked ~ .navbar a {
+        transform: translateY(0);
+        opacity: 1;
+        transition-delay: calc(.15s * var(--i));
+    }
+}
+
+/* --- HEADER ENDS --- */
+
+
+/* --- EDIT SECTIONS --- */
+
+p {
+    font-size: 1.1rem;
+}
+
+a {
+    text-decoration: none;
+}
+
+ul, li {
+    list-style: none;
+}
+
+.wrap-cta {
+    padding: 1.5rem 0;
+}
+
+.cta-a {
+    color: #fff;
+    font-weight: bold;
+    font-size: 1.2rem;
+    background-color: #4a8;
+    padding: .5rem 1rem;
+    border-radius: .2rem;
+}
+
+.cta-a:hover {
+    background-color: #fff;
+    border: 2px solid #4a8;
+    color: #4a8;
+}
+
+h1 {
+    font-size: 2.8rem;
+}
+
+h2 {
+    font-size: 2.5rem;
+}
+
+h3 {
+    font-size: 2.2rem;
+}
+
+.hero-section {
+    height: 90vh;
+    background: url('img/Sitio Web Tecnológico Elegante Elementos 3d Amarillo y Negro.png');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+}
+
+.wrap-hero-section {
+    max-width: 600px;
+    color: #fff;
+    padding: 100px;
+}
+
+/* --- Programas con los que trabajo --- */
+
+.sectiontwo {
+    margin: 5rem 0;
+    background-color: #f2f2f2;
+}
+
+.section h2 {
+    padding: 2rem 0;
+}
+
+.wrap-logos-section {
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo-brand {
+    width: 200px;
+    padding: 1rem 2rem;
+}
+
+/* --- Wrap Title --- */
+
+.wrap-title-section {
+    display: flex;
+    justify-content: center;
+    margin: 3rem 1rem;
+}
+
+/* --- Servicios --- */
+
+.wrap-servicios-section {
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+}
+
+.item-servicios-section {
+    padding: 1rem;
+}
+
+.item-servicios-section img {
+    width: 300px;
+    height: 225px;
+}
+
+/* --- Dos Columnas --- */
+
+.wrap-two-column {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.wrap-img_two-column {
+    padding: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-flow: column;
+}
+
+.wrap-text-column h3 {
+    padding: 2rem 0;
+}
+
+.wrap-text-column p {
+    padding-bottom: 1rem;
+}
+
+/* --- Formulario --- */
+
+section.two-column-section.form {
+    background-color: #f2f2f2;
+    padding: 3rem 0;
+}
+
+.form input, .form textarea {
+    display: flex;
+    width: 100%;
+    line-height: 1.75rem;
+    border: 1.5px solid #fff;
+    border-radius: 2rem;
+}
+
+.form textarea {
+    min-height: 200px;
+}
+
+input [type="submit"] {
+    border: 0;
+    display: inline;
+    cursor: pointer;
+}
+
+/* --- Footer --- */
+
+.footer-section {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.menu-footer-section {
+    padding: 1rem 0;
+}
+
+.wrap-social-logos ul, .wrap-menu-footer-section ul{
+    display: flex;
+    justify-content: center;
+}
+
+.social-logo {
+    max-width: 75px;
+    width: 100%;
+    padding: 1rem;
+}
+
+.wrap-menu-footer-section ul li {
+    font-size: 1.1rem;
+    padding: 1.5rem;
+}
+
+.footer-creds {
+    display: flex;
+    justify-content: center;
+    font-weight: bold;
+}
